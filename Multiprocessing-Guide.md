@@ -1,9 +1,9 @@
 You can not run your python code on a GPU unless you are using a library that is implemented to use parallel processing. Or you have to implement the parallel processing yourself. Running your recursive functions on GPU won't make it faster.<br>
 
-To make sure CUDA drivers are installed properly use this command in any OS:<br>
-`nvcc --version`<br>
+To make sure CUDA drivers are installed properly use this command in any OS:
+```nvcc --version```
 
-Do not use `nvidia-smi` command as it shows CUDA version even if it's not properly installed. It only works for older CUDA versions.<br>
+Do not use ```nvidia-smi``` command as it shows CUDA version even if it's not properly installed. It only works for older CUDA versions.<br>
 
 ### Pytorch:<br>
 In pytorch you have to specifically select the GPU using below code:
